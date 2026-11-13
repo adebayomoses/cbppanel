@@ -1,0 +1,39 @@
+Package: cbppanel
+Type: Package
+Title: County Manufacturing Panels and Cross-State Border Pairs
+Version: 0.1.0
+Authors@R:
+    person("Moses", "Adebayo", , "adebayomoses2021@gmail.com", role = c("aut", "cre", "cph"),
+           comment = c(ORCID = "0009-0000-0768-0801"))
+Description: Builds county-by-year panels of manufacturing employment and
+    establishments for the United States from the Census Bureau's County
+    Business Patterns, combining the imputed and industry-harmonised series
+    of Eckert, Fort, Schott and Yang (2021) <doi:10.3386/w26632> for 1975 to
+    2016 with the published Census county files from 2017 onward, and
+    filling cells the published files leave out. Industries are reported at
+    the three-digit NAICS level and grouped into energy-intensive and other
+    manufacturing. The package also builds pairs of contiguous counties that
+    straddle state borders from the Census county adjacency file and attaches
+    state Renewable Portfolio Standard measures from 'rpspanel', giving a
+    ready-to-use panel for cross-border research designs. Downloads are
+    cached locally and every source is documented.
+License: MIT + file LICENSE
+URL: https://github.com/adebayomoses/cbppanel
+BugReports: https://github.com/adebayomoses/cbppanel/issues
+Depends:
+    R (>= 4.1.0)
+Imports:
+    cli,
+    httr2 (>= 1.0.0),
+    rpspanel,
+    stats,
+    tools,
+    utils
+Suggests:
+    testthat (>= 3.1.7),
+    withr
+Config/testthat/edition: 3
+Encoding: UTF-8
+Language: en-GB
+Roxygen: list(markdown = TRUE)
+Config/roxygen2/version: 8.1.1
