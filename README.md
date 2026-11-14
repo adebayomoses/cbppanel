@@ -11,6 +11,8 @@ Renewable Portfolio Standard (RPS) measures from
 designed for cross-border research designs, such as testing whether state
 energy policy moves manufacturing to neighbouring states.
 
+![Map of U.S. counties on a state border, coloured by whether their state had an RPS in force in 2022](man/figures/README-border-map.png)
+
 ## What it does
 
 | Function | Returns |
@@ -50,6 +52,22 @@ border <- build_border_panel(1990:2022, panel = county)
 
 The first call downloads the imputed CBP panel (about 340 MB) and takes a
 few minutes; later calls use the cache.
+
+Summed over counties, the county panel gives national manufacturing
+employment, split into energy-intensive and other industries. The dashed
+line marks the switch from the imputed series to the published Census
+files:
+
+![Stacked area chart of U.S. manufacturing employment, 1990-2022, energy-intensive and other manufacturing](man/figures/README-national.png)
+
+Each row of the border panel belongs to a pair of neighbouring counties in
+different states, so the two sides can be compared year by year. For
+example, Cook County, Illinois, which adopted an RPS in 2007, and Lake
+County, Indiana, which has none:
+
+![Manufacturing employment in Cook County, IL and Lake County, IN, 1990-2022, log scale](man/figures/README-pair.png)
+
+The code for these figures is in `data-raw/readme_figures.R`.
 
 ## Data notes
 
