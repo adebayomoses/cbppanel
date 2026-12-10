@@ -1,6 +1,7 @@
 # cbppanel
 
 <!-- badges: start -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25060274.svg)](https://doi.org/10.5281/zenodo.25060274)
 <!-- badges: end -->
 
 **cbppanel** builds county-by-year panels of U.S. manufacturing employment
