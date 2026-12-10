@@ -1,7 +1,13 @@
 # cbppanel
 
 <!-- badges: start -->
+[![R-CMD-check](https://github.com/adebayomoses/cbppanel/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/adebayomoses/cbppanel/actions/workflows/R-CMD-check.yaml)
+[![Codecov test coverage](https://codecov.io/gh/adebayomoses/cbppanel/graph/badge.svg)](https://app.codecov.io/gh/adebayomoses/cbppanel)
+[![r-universe](https://adebayomoses.r-universe.dev/badges/cbppanel)](https://adebayomoses.r-universe.dev/cbppanel)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25060274.svg)](https://doi.org/10.5281/zenodo.25060274)
+[![Project Status: Active - The project has reached a stable, usable
+state and is being actively
+developed.](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
 <!-- badges: end -->
 
 **cbppanel** builds county-by-year panels of U.S. manufacturing employment
