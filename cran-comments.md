@@ -22,4 +22,4 @@ This is a new submission.
 
 ## Test environments
 
-* Local Windows 10, R 4.5.1
+* Local Windows 10, R 4.5.3
